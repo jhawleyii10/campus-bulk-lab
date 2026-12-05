@@ -1,13 +1,5 @@
 [
   {
-    "slug": "first-month-gym",
-    "title": "Your First Month in the Gym: What to Focus On",
-    "description": "The most important priorities for a new lifter's first month.",
-    "category": "Training",
-    "body_html": "<p>During your first month, focus on learning movements, building a routine, tracking workouts, and leaving the gym feeling like you could come back again.</p><h2>Do not rush progress</h2><p>Early consistency matters more than testing your maximum strength.</p>",
-    "publish_on": "2026-12-05"
-  },
-  {
     "slug": "bench-press-basics",
     "title": "Bench Press Basics for Beginners",
     "description": "A simple checklist for learning the bench press safely.",
@@ -46,5 +38,53 @@
     "category": "Nutrition",
     "body_html": "<p>Carry a bottle you actually like using, drink with meals, refill between classes, and increase fluids when training or spending time in heat.</p><h2>Make it automatic</h2><p>Pair drinking water with habits you already have instead of relying on remembering randomly.</p>",
     "publish_on": "2026-12-20"
+  },
+  {
+    "slug": "cheap-meal-prep",
+    "title": "Cheap Meal Prep Without Spending All Sunday Cooking",
+    "description": "A low-effort meal-prep method for students.",
+    "category": "Budget",
+    "body_html": "<p>Cook one protein, one carb, and one flexible side in larger batches. Use sauces or toppings to change the flavor during the week.</p><h2>Prep components, not perfect meals</h2><p>That gives you more variety with less work.</p>",
+    "publish_on": "2026-12-23"
+  },
+  {
+    "slug": "student-fitness-budget",
+    "title": "How to Build a $25 Fitness Budget",
+    "description": "Where a small monthly fitness budget can have the most impact.",
+    "category": "Budget",
+    "body_html": "<p>If you only have a little money to spend, prioritize needs over novelty. Food staples, a basic gym membership if campus access is unavailable, or replacing worn-out essentials usually beat trendy supplements.</p><h2>Spend where consistency improves</h2><p>The best purchase is often the one that removes a real barrier.</p>",
+    "publish_on": "2026-12-26"
+  },
+  {
+    "slug": "lifting-belt-beginner",
+    "title": "Do Beginners Need a Lifting Belt?",
+    "description": "A simple explanation of when a lifting belt may be useful.",
+    "category": "Gear",
+    "body_html": "<p>A belt can help some lifters brace during heavy compound lifts, but it is not required to start training. Beginners can make plenty of progress while learning how to brace without one.</p><h2>Do not use gear as a shortcut</h2><p>Learn the movement first, then decide whether a belt actually helps.</p>",
+    "publish_on": "2026-12-29"
+  },
+  {
+    "slug": "cheap-headphones-gym",
+    "title": "What Matters in Cheap Gym Headphones?",
+    "description": "Features to care about before spending too much on workout headphones.",
+    "category": "Gear",
+    "body_html": "<p>Fit, sweat resistance, battery life, and controls are usually more useful than fancy branding. If they stay in your ears and survive your routine, they are doing the job.</p><h2>Buy for function</h2><p>Gym headphones get dropped, sweated on, and thrown in bags, so durability matters.</p>",
+    "publish_on": "2027-01-01"
+  },
+  {
+    "slug": "fitness-with-classes",
+    "title": "How to Fit the Gym Around a College Schedule",
+    "description": "A practical scheduling strategy for training around classes.",
+    "category": "Lifestyle",
+    "body_html": "<p>Pick three reliable windows in your week and treat them like appointments. Shorter sessions before or after class are often easier to maintain than waiting for the perfect free evening.</p><h2>Use anchors</h2><p>Training after a specific class or before dinner can make the habit more automatic.</p>",
+    "publish_on": "2027-01-04"
+  },
+  {
+    "slug": "meal-plan-consistency",
+    "title": "How to Stay Consistent With a Meal Plan at College",
+    "description": "Ways to keep a simple eating routine during unpredictable weeks.",
+    "category": "Lifestyle",
+    "body_html": "<p>Use flexible meal templates instead of exact recipes. For example: protein + carb + fruit or vegetable + calorie booster.</p><h2>Have backup options</h2><p>A shelf-stable snack or quick dining-hall choice can save the day when your normal plan falls apart.</p>",
+    "publish_on": "2027-01-07"
   }
 ]
