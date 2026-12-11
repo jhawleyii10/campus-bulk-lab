@@ -1,13 +1,5 @@
 [
   {
-    "slug": "squat-basics",
-    "title": "Squat Basics for Beginners",
-    "description": "Simple cues for learning a comfortable squat pattern.",
-    "category": "Training",
-    "body_html": "<p>Use a stance that feels natural, keep the whole foot connected to the floor, control the descent, and choose a depth you can manage with good balance.</p><h2>Use variations if needed</h2><p>Goblet squats, leg press, or other squat patterns can help while you learn.</p>",
-    "publish_on": "2026-12-11"
-  },
-  {
     "slug": "deadlift-basics",
     "title": "Deadlift Basics for Beginners",
     "description": "A straightforward introduction to learning a hip-hinge movement.",
